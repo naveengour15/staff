@@ -1,0 +1,36 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('marketing_template_requests', function (Blueprint $table) {
+            $table->id();
+            $table->string('tenant_id')->nullable();
+            $table->string('template_name')->nullable();
+            $table->string('category')->nullable();
+            $table->text('template_message')->nullable();
+            $table->string('language')->nullable();
+            $table->text('additional_notes')->nullable();
+            $table->string('status')->default('pending')->comment('pending, approved, rejected');
+            $table->text('admin_remark')->nullable();
+            $table->timestamp('reviewed_at')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('marketing_template_requests');
+    }
+};

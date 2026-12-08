@@ -1,0 +1,71 @@
+
+.main-wrap{
+    overflow: hidden;
+}
+
+/* Document Tracker css start  */
+
+.document-tracker-filter{
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+.search-emloyee-input{
+    padding: 9px 12px;
+}
+
+.document-tracker-filter-btn{
+    display: flex;
+    gap: 10px;
+}
+
+@media(max-width:1199px){
+    .document-tracker-filter{
+   flex-wrap: wrap;
+   justify-content: end;
+}
+}
+
+@media(max-width:768px) {
+    .topbar > div span,
+    .topbar > div{
+        display: none;
+    }
+    .profiledoc{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:20px;
+    }
+    .profiledoc >div{
+        flex-wrap: wrap;
+                width: 100%;
+    }
+
+    .otp-inputs input {
+        font-size: 18px  !important;
+        padding: 10px 5px !important;
+    }
+
+    .otp-inputs {
+        grid-template-columns: repeat(6, 1fr)  !important;
+    }
+
+    .mobilehide,
+    .login-left h1 br{
+        display: none;
+    }
+    .mobilemb{
+        margin-bottom: 0 !important;
+    }
+    .main-wrap{
+        width: 100% !important;
+    }
+       
+}
+
+@media(max-width:575px){
+   .document-tracker-filter-btn{
+    width: 100%;
+}
+}

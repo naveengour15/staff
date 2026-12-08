@@ -1,0 +1,1782 @@
+.trail-table-action-btn {
+    display: flex;
+    gap: 6px;
+}
+
+.employee-record-box {
+    margin-bottom: 0 !important;
+    padding: 20px 20px 0px 20px;
+}
+
+.content {
+    overflow-y: auto;
+}
+
+.apply-date-box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lop-register-filter {
+    display: flex;
+}
+
+.chat-form-box {
+    display: flex;
+    gap: 8px;
+    padding: 20px;
+}
+
+/* Desktop */
+.late-tracker-table-wrapper {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.late-tracker-table-wrapper th,
+.late-tracker-table-wrapper td {
+    padding: 12px;
+    border: 1px solid #e5e5e5;
+    vertical-align: top;
+}
+
+.payroll-report-filter-box {
+    display: flex;
+    gap: 15px;
+    align-items: end;
+}
+
+.payroll-report-filter-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.payroll-report-filter-btn {
+    display: flex;
+    gap: 15px;
+}
+
+.attrition-record-box {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+    align-items: end;
+}
+
+.attrition-filter-btn {
+    display: flex;
+    gap: 15px;
+}
+
+.attrition-filter-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.communication-history-table-box {
+    overflow-x: auto;
+}
+
+.communication-history-table-wrapper {
+    width: 100%;
+    min-width: 900px;
+}
+
+.read-recipt-box {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.web-inquery-search-filter-box {
+    display: flex;
+    align-items: end;
+    gap: 14px;
+}
+
+.web-inquery-filter-btn {
+    display: flex;
+    gap: 14px;
+}
+
+.add-new-plan-top-box{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.add-form-box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.add-form-box .form-group{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.plan-save-btn-box{
+    margin-top: 30px;
+    display: flex;
+    justify-content: end;
+}
+
+.plan-header{
+    margin-top: 20px;
+}
+
+.staff-plan-table-box{
+    overflow-x:auto;
+}
+
+.staff-plan-table-wrapper{
+    min-width:1200px;
+}
+
+@media(max-width:1399px) {
+    .hr-communication-filter-form {
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+}
+
+@media(max-width:1199px) {
+    .leave-filter-main-box {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        padding: 10px 10px !important;
+    }
+
+    .web-inquery-search-filter-box {
+        flex-direction: column;
+    }
+}
+
+@media (max-width:991px) {
+    .add-form-box{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .card-body-02 {
+        padding: 10px !important;
+    }
+
+    .trail-table td:nth-child(1)::before {
+        content: "Ticket No";
+    }
+
+    .trail-table td:nth-child(2)::before {
+        content: "Assign To";
+    }
+
+    .trail-table td:nth-child(3)::before {
+        content: "By";
+    }
+
+    .trail-table td:nth-child(4)::before {
+        content: "Shop Name";
+    }
+
+    .trail-table td:nth-child(5)::before {
+        content: "Mobile";
+    }
+
+    .trail-table td:nth-child(6)::before {
+        content: "Call Category";
+    }
+
+    .trail-table td:nth-child(7)::before {
+        content: "Call Type";
+    }
+
+    .trail-table td:nth-child(8)::before {
+        content: "Status";
+    }
+
+    .trail-table td:nth-child(9)::before {
+        content: "Master";
+    }
+
+    .trail-table td:nth-child(10)::before {
+        content: "Category";
+    }
+
+    .trail-table td:nth-child(11)::before {
+        content: "Sub Cat";
+    }
+
+    .trail-table td:nth-child(12)::before {
+        content: "Description";
+    }
+
+    .trail-table td:nth-child(13)::before {
+        content: "Remark";
+    }
+
+    .trail-table td:nth-child(14)::before {
+        content: "Date";
+    }
+
+    .trail-table td:nth-child(15)::before {
+        content: "Actions";
+
+    }
+
+    /* history table css start  */
+
+    .history-table td:nth-child(1)::before {
+        content: "ID";
+    }
+
+    .history-table td:nth-child(2)::before {
+        content: "Date";
+    }
+
+    .history-table td:nth-child(3)::before {
+        content: "Status";
+    }
+
+    .history-table td:nth-child(4)::before {
+        content: "Call Type";
+    }
+
+    .history-table td:nth-child(5)::before {
+        content: "Call Category";
+    }
+
+    .history-table td:nth-child(6)::before {
+        content: "Category";
+    }
+
+    .history-table td:nth-child(7)::before {
+        content: "Sub Category";
+    }
+
+    .history-table td:nth-child(8)::before {
+        content: "Description";
+    }
+
+    .history-table td:nth-child(9)::before {
+        content: "Remark";
+    }
+
+    .history-table td:nth-child(10)::before {
+        content: "Assigned To";
+    }
+
+    .history-table td:nth-child(11)::before {
+        content: "By";
+    }
+
+    .trail-table-action-btn {
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+
+    /* .trail-table,
+    .history-table {
+        padding: 10px;
+
+    } */
+
+    .performance-table thead {
+        display: none;
+    }
+
+    .performance-table,
+    .performance-table tbody,
+    .performance-table tr,
+    .performance-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .performance-table tr {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+
+    .performance-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+        text-align: right;
+    
+    }
+
+    .performance-table td::before {
+        min-width: 110px;
+        text-align: left;
+        font-weight: 600;
+        color: #111827;
+    }
+
+    .performance-table td:last-child {
+        border-bottom: none;
+    }
+
+    .apply-date-box {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .fnf-records-table-wrapper {
+        min-width: 100% !important;
+        width: 100% !important;
+        table-layout: fixed;
+    }
+
+    /*  table responsive  */
+
+    .late-tracker-table-wrapper,
+    .late-tracker-table-wrapper thead,
+    .late-tracker-table-wrapper tbody,
+    .late-tracker-table-wrapper th,
+    .late-tracker-table-wrapper td,
+    .late-tracker-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .late-tracker-table-wrapper thead {
+        display: none;
+    }
+
+    .late-tracker-table-wrapper tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .late-tracker-table-wrapper tr {
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        background-color: #fff;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+        padding: 15px;
+    }
+
+    .late-tracker-table-wrapper td {
+        border: none;
+        padding: 10px 0;
+        width: 100%;
+    }
+
+    /* Employee Section */
+    .late-tracker-table-wrapper td:first-child {
+        border-bottom: 1px solid #eee;
+        margin-bottom: 10px;
+        padding-bottom: 15px;
+    }
+
+    .late-tracker-table-wrapper td:nth-child(2)::before {
+        content: "Months (Jan - Jun)";
+        display: block;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    .late-tracker-table-wrapper td:nth-child(3)::before {
+        content: "Months (Jul - Dec)";
+        display: block;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    /* Inner Month Tables */
+    .late-tracker-table-wrapper td table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .late-tracker-table-wrapper td table tr {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 8px 0;
+        margin: 0;
+        border: none;
+        box-shadow: none;
+        background: transparent;
+        border-bottom: 1px dashed #ddd;
+        border-radius: 0;
+    }
+
+    .late-tracker-table-wrapper td table tr:last-child {
+        border-bottom: none;
+    }
+
+    .late-tracker-table-wrapper td table td {
+        padding: 0;
+        border: none;
+        width: auto;
+    }
+
+    .late-tracker-table-wrapper td table td:last-child {
+        text-align: right !important;
+        font-size: 13px;
+    }
+
+
+    /* headcount table responsive  */
+
+
+    .headcount-report-table-wrapper,
+    .headcount-report-table-wrapper thead,
+    .headcount-report-table-wrapper tbody,
+    .headcount-report-table-wrapper th,
+    .headcount-report-table-wrapper td,
+    .headcount-report-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .headcount-report-table-wrapper thead {
+        display: none;
+    }
+
+    .headcount-report-table-wrapper tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .headcount-report-table-wrapper tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    }
+
+    .headcount-report-table-wrapper td {
+        border: none;
+        padding: 8px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        text-align: right;
+    }
+
+    .headcount-report-table-wrapper td::before {
+        font-weight: 600;
+        color: #555;
+        text-align: left;
+    }
+
+    .headcount-report-table-wrapper td:nth-child(1)::before {
+        content: "Department";
+    }
+
+    .headcount-report-table-wrapper td:nth-child(2)::before {
+        content: "Status";
+    }
+
+    .headcount-report-table-wrapper td:nth-child(3)::before {
+        content: "Employee Count";
+    }
+
+    .headcount-report-table-wrapper td:nth-child(3) {
+        font-weight: 700;
+        color: #111;
+    }
+
+    .headcount-report-table-wrapper .badge {
+        white-space: normal;
+        word-break: break-word;
+        text-align: center;
+    }
+
+    /* monthlty payroll table  */
+
+    .monthly-payroll-table-wrapper,
+    .monthly-payroll-table-wrapper thead,
+    .monthly-payroll-table-wrapper tbody,
+    .monthly-payroll-table-wrapper th,
+    .monthly-payroll-table-wrapper td,
+    .monthly-payroll-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .monthly-payroll-table-wrapper thead {
+        display: none;
+    }
+
+    .monthly-payroll-table-wrapper tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .monthly-payroll-table-wrapper tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 14px;
+        padding: 15px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+    }
+
+    .monthly-payroll-table-wrapper td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        padding: 8px 0;
+        border: none;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .monthly-payroll-table-wrapper td::before {
+        font-weight: 600;
+        color: #666;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    .monthly-payroll-table-wrapper td:nth-child(1)::before {
+        content: "Month";
+    }
+
+    .monthly-payroll-table-wrapper td:nth-child(2)::before {
+        content: "Year";
+    }
+
+    .monthly-payroll-table-wrapper td:nth-child(3)::before {
+        content: "Employees";
+    }
+
+    .monthly-payroll-table-wrapper td:nth-child(4)::before {
+        content: "Gross Salary";
+    }
+
+    .monthly-payroll-table-wrapper td:nth-child(5)::before {
+        content: "Net Salary";
+    }
+
+    /* Employee Count Badge */
+    .monthly-payroll-table-wrapper td:nth-child(3) span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 40px;
+    }
+
+    /* Optional Header Row Style */
+    .monthly-payroll-table-wrapper tr td:first-child {
+        padding-top: 0;
+    }
+
+    .monthly-payroll-table-wrapper tr td:last-child {
+        padding-bottom: 0;
+    }
+
+    .payroll-report-filter-box {
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+
+
+    /* compliance table responsive  */
+
+    .compliance-table-wrapper,
+    .compliance-table-wrapper thead,
+    .compliance-table-wrapper tbody,
+    .compliance-table-wrapper th,
+    .compliance-table-wrapper td,
+    .compliance-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .compliance-table-wrapper thead {
+        display: none;
+    }
+
+    .compliance-table-wrapper tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .compliance-table-wrapper tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    }
+
+    .compliance-table-wrapper td {
+        border: none;
+        padding: 8px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        text-align: right;
+    }
+
+    .compliance-table-wrapper td::before {
+        font-weight: 600;
+        color: #666;
+        text-align: left;
+    }
+
+    .compliance-table-wrapper td:nth-child(1)::before {
+        content: "Risk Level";
+    }
+
+    .compliance-table-wrapper td:nth-child(2)::before {
+        content: "Count";
+    }
+
+    .compliance-table-wrapper .badge {
+        white-space: nowrap;
+    }
+
+    .attrition-record-box {
+        flex-wrap: wrap;
+        justify-content: end;
+    }
+
+    /* attrition table css start  */
+
+    .monthly-attrition-table-wrapper,
+    .monthly-attrition-table-wrapper thead,
+    .monthly-attrition-table-wrapper tbody,
+    .monthly-attrition-table-wrapper th,
+    .monthly-attrition-table-wrapper td,
+    .monthly-attrition-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .monthly-attrition-table-wrapper thead {
+        display: none;
+    }
+
+    .monthly-attrition-table-wrapper tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .monthly-attrition-table-wrapper tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+    }
+
+    .monthly-attrition-table-wrapper td {
+        border: none !important;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        padding: 7px 0;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .monthly-attrition-table-wrapper td::before {
+        font-weight: 600;
+        color: #666;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(1)::before {
+        content: "Month";
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(2)::before {
+        content: "Opening";
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(3)::before {
+        content: "Closing";
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(4)::before {
+        content: "Average";
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(5)::before {
+        content: "Exited";
+    }
+
+    .monthly-attrition-table-wrapper td:nth-child(6)::before {
+        content: "Attrition Rate";
+    }
+
+    /* Yearly Total Row */
+    .monthly-attrition-table-wrapper tr.table-dark {
+        background: #111 !important;
+        color: #fff !important;
+        border: none;
+    }
+
+    .monthly-attrition-table-wrapper tr.table-dark td {
+        color: #fff !important;
+    }
+
+    .monthly-attrition-table-wrapper tr.table-dark td::before {
+        color: rgba(255, 255, 255, .8);
+    }
+
+    /* Empty Month Rows */
+    .monthly-attrition-table-wrapper tr.text-muted {
+        opacity: .75;
+        background: #f8f9fa;
+    }
+
+    /* Badge Alignment */
+    .monthly-attrition-table-wrapper .badge {
+        white-space: nowrap;
+    }
+
+    /* Month Name Highlight */
+    .monthly-attrition-table-wrapper td:first-child {
+        font-weight: 600;
+    }
+
+    /* communication section css start  */
+
+
+    .communication-history-table-box {
+        overflow-x: hidden;
+    }
+
+    .communication-history-table-wrapper {
+        min-width: unset !important;
+        width: 100%;
+    }
+
+    .communication-history-table-wrapper,
+    .communication-history-table-wrapper thead,
+    .communication-history-table-wrapper tbody,
+    .communication-history-table-wrapper tr,
+    .communication-history-table-wrapper td {
+        display: block;
+        width: 100%;
+    }
+
+    .communication-history-table-wrapper thead {
+        display: none;
+    }
+
+    .communication-history-table-wrapper,
+    .communication-history-table-wrapper thead,
+    .communication-history-table-wrapper tbody,
+    .communication-history-table-wrapper th,
+    .communication-history-table-wrapper td,
+    .communication-history-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .communication-history-table-wrapper thead {
+        display: none;
+    }
+
+    .communication-history-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        padding: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .communication-history-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 10px 0;
+        border: none;
+        border-bottom: 1px solid #eee;
+        text-align: right;
+    }
+
+    .communication-history-table-wrapper tbody td:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .communication-history-table-wrapper tbody td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #666;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    /* Actions */
+    .communication-history-table-wrapper tbody td[data-label="Actions"] {
+        align-items: stretch;
+    }
+
+    .communication-history-table-wrapper tbody td[data-label="Actions"] button {
+        width: auto;
+        margin: 4px 0 !important;
+    }
+
+    /* Lop register css box  */
+
+    .lop-register-card-box {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    .lop-register-table-wrapper,
+    .lop-register-table-wrapper thead,
+    .lop-register-table-wrapper tbody,
+    .lop-register-table-wrapper tr,
+    .lop-register-table-wrapper td {
+        display: block;
+        width: 100%;
+    }
+
+    .lop-register-table-wrapper thead {
+        display: none;
+    }
+
+    .lop-register-table-box {
+        overflow: hidden;
+    }
+
+    .lop-register-table-wrapper {
+        min-width: unset !important;
+    }
+
+    .lop-register-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .lop-register-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 10px 0;
+        border: none;
+        border-bottom: 1px solid #eee;
+        text-align: right;
+    }
+
+    .lop-register-table-wrapper tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .lop-register-table-wrapper tbody td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: var(--muted);
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    /* Employee section */
+    .lop-register-table-wrapper tbody td:first-child {
+        display: block;
+        text-align: left;
+        padding-bottom: 15px;
+    }
+
+    .lop-register-table-wrapper tbody td:first-child::before {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--peach);
+    }
+
+    .lop-register-table-wrapper tbody td:first-child>div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .department-edit-table-wrapper,
+    .department-edit-table-wrapper thead,
+    .department-edit-table-wrapper tbody,
+    .department-edit-table-wrapper tr,
+    .department-edit-table-wrapper td {
+        display: block;
+        width: 100%;
+    }
+
+    .department-edit-table-wrapper thead {
+        display: none;
+    }
+
+    .department-edit-table {
+        overflow: hidden;
+    }
+
+    .department-edit-table-wrapper {
+        min-width: unset !important;
+    }
+
+    .department-edit-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .department-edit-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 10px 0;
+        border: none;
+        border-bottom: 1px solid #eee;
+        text-align: right;
+    }
+
+    .department-edit-table-wrapper tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .department-edit-table-wrapper tbody td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: var(--muted);
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    /* Employee Row */
+    .department-edit-table-wrapper tbody td:first-child {
+        display: block;
+        text-align: left;
+        padding-bottom: 15px;
+    }
+
+    .department-edit-table-wrapper tbody td:first-child::before {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--peach);
+    }
+
+    .department-edit-table-wrapper tbody td:first-child>div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .emp-report-table-box,
+    .emp-report-table-box thead,
+    .emp-report-table-box tbody,
+    .emp-report-table-box tr,
+    .emp-report-table-box td {
+        display: block;
+        width: 100%;
+    }
+
+    .emp-report-table-box thead {
+        display: none;
+    }
+
+    .emp-report-table-box tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .emp-report-table-box td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 8px 0 !important;
+        border: none !important;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .emp-report-table-box td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #666;
+        text-align: left;
+        flex: 0 0 100px;
+    }
+
+    .emp-report-table-box .tbl-empty {
+        text-align: center !important;
+        padding: 15px !important;
+    }
+
+    .emp-report-table-box .tbl-empty::before {
+        display: none;
+    }
+
+    .card-02{
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    .card-02 .card-body{
+        padding: 0;
+    }
+
+    .card-02 .card-hdr{
+        padding: 14px 0px;
+        border-bottom: none;
+    }
+
+    .tbl-wrap.lop-register-table-info-box{
+        overflow:visible;
+    }
+
+    .lop-register-table-info-wrapper{
+        width:100%;
+        border-collapse:separate;
+    }
+
+    .lop-register-table-info-wrapper thead{
+        display:none;
+    }
+
+    .lop-register-table-info-wrapper,
+    .lop-register-table-info-wrapper tbody,
+    .lop-register-table-info-wrapper tr,
+    .lop-register-table-info-wrapper td{
+        display:block;
+        width:100%;
+    }
+
+    .lop-register-table-info-wrapper tr{
+        background:#fff;
+        border:1px solid #e5e7eb;
+        border-radius:12px;
+        margin-bottom:15px;
+        padding:12px;
+        box-shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+
+    .lop-register-table-info-wrapper td{
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:12px;
+        padding:8px 0;
+        border-bottom:1px dashed #ececec;
+        text-align:right !important;
+        word-break:break-word;
+    }
+
+    .lop-register-table-info-wrapper td:last-child{
+        border-bottom:none;
+    }
+
+    .lop-register-table-info-wrapper td::before{
+        font-weight:700;
+        color:#374151;
+        text-align:left;
+        flex:0 0 120px;
+        max-width:120px;
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(1)::before{
+        content:"Employee";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(2)::before{
+        content:"Dept";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(3)::before{
+        content:"Date";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(4)::before{
+        content:"Type";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(5)::before{
+        content:"Hours Worked";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(6)::before{
+        content:"LOP Days";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(7)::before{
+        content:"Reason";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(8)::before{
+        content:"Salary Impact";
+    }
+
+    .lop-register-table-info-wrapper td:nth-child(9)::before{
+        content:"Added By";
+    }
+
+    .lop-register-table-info-wrapper td > *{
+        max-width:65%;
+    }
+
+    .lop-register-table-info-wrapper .av{
+        flex-shrink:0;
+    }
+
+     .tbl-wrap.department-wise-table-box{
+        overflow:visible;
+    }
+
+    .department-wise-table-wrapper{
+        width:100%;
+        border-collapse:separate;
+    }
+
+    .department-wise-table-wrapper thead{
+        display:none;
+    }
+
+    .department-wise-table-wrapper,
+    .department-wise-table-wrapper tbody,
+    .department-wise-table-wrapper tr,
+    .department-wise-table-wrapper td{
+        display:block;
+        width:100%;
+    }
+
+    .department-wise-table-wrapper tr{
+        background:#fff;
+        border:1px solid #e5e7eb;
+        border-radius:12px;
+        margin-bottom:15px;
+        padding:12px;
+        box-shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+
+    .department-wise-table-wrapper td{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:12px;
+        padding:10px 0;
+        border-bottom:1px dashed #ececec;
+        text-align:right !important;
+    }
+
+    .department-wise-table-wrapper td:last-child{
+        border-bottom:none;
+    }
+
+    .department-wise-table-wrapper td::before{
+        font-weight:700;
+        color:#374151;
+        text-align:left;
+        flex:0 0 120px;
+    }
+
+    .department-wise-table-wrapper td:nth-child(1)::before{
+        content:"Department";
+    }
+
+    .department-wise-table-wrapper td:nth-child(2)::before{
+        content:"Emps";
+    }
+
+    .department-wise-table-wrapper td:nth-child(3)::before{
+        content:"PL Used";
+    }
+
+    .department-wise-table-wrapper td:nth-child(4)::before{
+        content:"Pending";
+    }
+
+    .department-wise-table-wrapper td:nth-child(5)::before{
+        content:"LOP Days";
+    }
+
+    .department-wise-table-wrapper td:nth-child(6)::before{
+        content:"Avg Bal";
+    }
+
+     .carry-forward-table-wrapper,
+    .carry-forward-table-wrapper tbody,
+    .carry-forward-table-wrapper tr,
+    .carry-forward-table-wrapper td{
+        display:block;
+        width:100%;
+    }
+
+    .carry-forward-table-wrapper thead{
+        display:none;
+    }
+
+    .carry-forward-table-wrapper tr{
+        margin-bottom:15px;
+        border:1px solid #e5e7eb;
+        border-radius:10px;
+        padding:10px;
+        background:#fff;
+        box-shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+
+    .carry-forward-table-wrapper td{
+        position:relative;
+        padding:8px 10px 8px 48%;
+        text-align:right !important;
+        border:none;
+        border-bottom:1px dashed #eee;
+        min-height:38px;
+        word-break:break-word;
+    }
+
+    .carry-forward-table-wrapper td:last-child{
+        border-bottom:none;
+    }
+
+    .carry-forward-table-wrapper td::before{
+        position:absolute;
+        left:10px;
+        top:8px;
+        width:42%;
+        font-weight:700;
+        text-align:left;
+        color:#555;
+    }
+
+    .carry-forward-table-wrapper td:nth-child(1)::before{
+        content:"Employee";
+    }
+
+    .carry-forward-table-wrapper td:nth-child(2)::before{
+        content:"Balance Now";
+    }
+
+    .carry-forward-table-wrapper td:nth-child(3)::before{
+        content:"CF Allowed";
+    }
+
+    .carry-forward-table-wrapper td:nth-child(4)::before{
+        content:"Lapsing";
+    }
+
+    .carry-forward-table-wrapper td:nth-child(5)::before{
+        content:"Next Year Opening";
+    }
+
+
+    .top-leave-table-wrapper,
+    .top-leave-table-wrapper tbody,
+    .top-leave-table-wrapper tr,
+    .top-leave-table-wrapper td{
+        display:block;
+        width:100%;
+    }
+
+    .top-leave-table-wrapper thead{
+        display:none;
+    }
+
+    .top-leave-table-wrapper tr{
+        margin-bottom:15px;
+        border:1px solid #e5e7eb;
+        border-radius:10px;
+        padding:10px;
+        background:#fff;
+        box-shadow:0 2px 8px rgba(0,0,0,.05);
+    }
+
+    .top-leave-table-wrapper td{
+        position:relative;
+        padding:8px 10px 8px 45%;
+        text-align:right !important;
+        border:none;
+        border-bottom:1px dashed #eee;
+        min-height:38px;
+        word-break:break-word;
+    }
+
+    .top-leave-table-wrapper td:last-child{
+        border-bottom:none;
+    }
+
+    .top-leave-table-wrapper td::before{
+        position:absolute;
+        left:10px;
+        top:8px;
+        width:40%;
+        font-weight:700;
+        text-align:left;
+        color:#555;
+    }
+
+    .top-leave-table-wrapper td:nth-child(1)::before{
+        content:"Employee";
+    }
+
+    .top-leave-table-wrapper td:nth-child(2)::before{
+        content:"Dept";
+    }
+
+    .top-leave-table-wrapper td:nth-child(3)::before{
+        content:"Used";
+    }
+
+    .top-leave-table-wrapper td:nth-child(4)::before{
+        content:"Balance";
+    }
+
+    .top-leave-table-wrapper td:nth-child(5)::before{
+        content:"Risk";
+    }
+
+    .top-leave-table-wrapper .tbl-empty{
+        text-align:center !important;
+        padding:15px !important;
+    }
+
+    .top-leave-table-wrapper .tbl-empty::before{
+        display:none;
+    }
+
+    .tenant-box-staff-table{
+        margin-top: 20px;
+    }
+
+    /* super admin plan staff table responsive css */
+    .staff-plan-table-box{
+        overflow-x:visible;
+    }
+
+    .staff-plan-table-wrapper{
+        min-width:100%;
+    }
+
+    .plan-text-end{
+        text-align: end;
+    }
+
+     .staff-plan-table-wrapper thead{
+        display:none;
+    }
+
+    .staff-plan-table-wrapper,
+    .staff-plan-table-wrapper tbody,
+    .staff-plan-table-wrapper tr,
+    .staff-plan-table-wrapper td{
+        display:block;
+        width:100%;
+    }
+
+    .staff-plan-table-wrapper tr{
+        margin-bottom:15px;
+        padding:15px;
+        border:1px solid #ddd;
+        border-radius:10px;
+        background:#fff;
+    }
+
+    .staff-plan-table-wrapper td{
+        display:flex;
+        justify-content:space-between;
+        gap:15px;
+        border:none !important;
+        padding:8px 0;
+    }
+
+    .staff-plan-table-wrapper td::before{
+        content:attr(data-label);
+        font-weight:600;
+        min-width:80px;
+        text-align:left;
+    }
+    .plan-header{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .plan-header .search-input{
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .pjp-update-history-table-wrapper,
+    .pjp-update-history-table-wrapper thead,
+    .pjp-update-history-table-wrapper tbody,
+    .pjp-update-history-table-wrapper th,
+    .pjp-update-history-table-wrapper td,
+    .pjp-update-history-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .pjp-update-history-table-wrapper thead {
+        display: none;
+    }
+
+    .pjp-update-history-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 12px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .pjp-update-history-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 8px 0 !important;
+        border: none !important;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .pjp-update-history-table-wrapper tbody td::before {
+        font-weight: 700;
+        color: #111827;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .pjp-update-history-table-wrapper tbody td:nth-child(1)::before {
+        content: "Date";
+    }
+
+    .pjp-update-history-table-wrapper tbody td:nth-child(2)::before {
+        content: "Location";
+    }
+
+    .pjp-update-history-table-wrapper tbody td:nth-child(3)::before {
+        content: "Remark";
+    }
+
+    .pjp-update-history-table-wrapper tbody td:nth-child(4)::before {
+        content: "Action";
+    }
+
+    .pjp-update-history-table-wrapper tbody td:nth-child(5)::before {
+        content: "Updated At";
+    }
+
+    .pjp-update-history-table-wrapper tbody td span {
+        max-width: 100%;
+    }
+
+    .pjp-action-history-table {
+        padding: 0 !important;
+        overflow: visible !important;
+        max-height: unset !important;
+    }
+
+    .pjp-action-history-table-wrapper {
+        padding: 10px;
+    }
+
+    .pjp-action-history-table-wrapper,
+    .pjp-action-history-table-wrapper thead,
+    .pjp-action-history-table-wrapper tbody,
+    .pjp-action-history-table-wrapper tr,
+    .pjp-action-history-table-wrapper th,
+    .pjp-action-history-table-wrapper td {
+        display: block;
+        width: 100%;
+    }
+
+    .pjp-action-history-table-wrapper thead {
+        display: none;
+    }
+
+    .pjp-action-history-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        padding: 14px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .pjp-action-history-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 8px 0;
+        border: none;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .pjp-action-history-table-wrapper tbody td::before {
+        font-weight: 700;
+        color: #374151;
+        text-align: left;
+    }
+
+    .pjp-action-history-table-wrapper tbody td:nth-child(1)::before {
+        content: "Action";
+    }
+
+    .pjp-action-history-table-wrapper tbody td:nth-child(2)::before {
+        content: "Updated By";
+    }
+
+    .pjp-action-history-table-wrapper tbody td:nth-child(3)::before {
+        content: "Reject Reason";
+    }
+
+    .pjp-action-history-table-wrapper tbody td:nth-child(4)::before {
+        content: "Date";
+    }
+
+    .travel-conveyance-table {
+        overflow: visible;
+    }
+
+    .travel-conveyance-table-wrapper,
+    .travel-conveyance-table-wrapper thead,
+    .travel-conveyance-table-wrapper tbody,
+    .travel-conveyance-table-wrapper th,
+    .travel-conveyance-table-wrapper td,
+    .travel-conveyance-table-wrapper tr {
+        display: block;
+        width: 100%;
+    }
+
+    .travel-conveyance-table-wrapper thead {
+        display: none;
+    }
+
+    .travel-conveyance-table-wrapper tbody tr {
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        padding: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    }
+
+    .travel-conveyance-table-wrapper tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 8px 0;
+        border-bottom: 1px dashed #eee;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .travel-conveyance-table-wrapper tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .travel-conveyance-table-wrapper tbody td::before {
+        font-weight: 700;
+        color: #555;
+        text-align: left;
+        flex: 0 0 120px;
+    }
+
+
+    .travel-conveyance-table-wrapper tbody td:nth-child(7),
+    .travel-conveyance-table-wrapper tbody td:nth-child(8) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .travel-conveyance-table-wrapper .btn {
+        margin: 2px;
+    }
+
+    .travel-conveyance-table-wrapper td::before {
+        content: attr(data-label);
+    }
+
+    .performance-table-wrapper thead {
+        display: none;
+    }
+
+    .performance-table-wrapper,
+    .performance-table-wrapper tbody,
+    .performance-table-wrapper tr,
+    .performance-table-wrapper td {
+        display: block;
+        width: 100%;
+    }
+
+    .performance-table-wrapper tr {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        padding: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+    }
+
+    .performance-table-wrapper td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 8px 0;
+        border: none;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .performance-table-wrapper td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #333;
+        text-align: left;
+        flex: 0 0 130px;
+    }
+
+    .performance-table-wrapper td:first-child {
+        padding-top: 0;
+    }
+
+    .performance-table-wrapper td:last-child {
+        padding-bottom: 0;
+    }
+
+    .performance-table-box {
+        overflow: visible !important;
+    }
+}
+
+@media(max-width:575px) {
+    .upload-employee-img {
+        grid-template-columns: 1fr !important;
+    }
+
+    .processPayrollBtn {
+        min-width: 120px !important;
+    }
+
+    .payroll-report-filter-wrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .payroll-report-filter-btn {
+        width: 100%;
+    }
+
+    .payroll-report-filter-btn .payroll-report-btn {
+        width: 50%;
+        justify-content: center;
+    }
+
+    .attrition-filter-wrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .attrition-filter-btn {
+        width: 100%;
+    }
+
+    .attrition-filter-btn .btn {
+        width: 50%;
+        justify-content: center;
+    }
+
+    .page-hdr-left h1 {
+        font-size: 18px !important;
+    }
+
+    .read-recipt-box {
+        grid-template-columns: 1fr;
+        justify-content: start;
+    }
+
+
+    .read-receipt-modal {
+        width: calc(100% - 20px) !important;
+        max-width: none !important;
+        margin: 10px;
+    }
+
+    #readsListContainer {
+        max-height: 250px;
+        padding-right: 0 !important;
+    }
+
+    .read-recipt-box {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px;
+        border: 1px solid #e5e5e5;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    .read-recipt-box span {
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: unset !important;
+    }
+
+    .read-recipt-box span:nth-child(2) {
+        align-self: flex-start;
+    }
+
+    .read-recipt-box span:nth-child(3) {
+        font-size: 11px !important;
+        color: #888;
+    }
+
+    .web-inquery-filter-btn {
+   width: 100%;
+}
+    .web-inquery-filter-btn .btn{
+   width: 50%;
+}
+
+.add-form-box{
+    grid-template-columns: repeat(1,1fr);
+}
+}

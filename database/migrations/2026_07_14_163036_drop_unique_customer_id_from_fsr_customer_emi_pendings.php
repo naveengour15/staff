@@ -1,0 +1,29 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('fsr_customer_emi_pendings', function (Blueprint $table) {
+            $table->dropUnique('fsr_customer_emi_pendings_customer_id_unique');
+            $table->decimal('emi_amount', 18, 2)->change();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('fsr_customer_emi_pendings', function (Blueprint $table) {
+            $table->decimal('emi_amount', 10, 2)->change();
+        });
+    }
+};
